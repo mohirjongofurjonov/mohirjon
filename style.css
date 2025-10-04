@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-color: #CD5D5D;
+}
+
+.contener{
+    max-width: 80%;
+    margin: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 113px;
+}
+
+ul{
+    display: flex;
+    gap: 92px;
+    
+}
+
+.box{
+    width: 300px;
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+
+.box p{
+    background-color: black;
+    color:white;
+    margin: 24px;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 23px;
+}
+
+.parent{
+    color: black;
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+
+}
